@@ -1,0 +1,20 @@
+{
+  "name": "Frutiger Aero Aqua Vista",
+  "bg": "#d9f5ff",
+  "text": "#062d49",
+  "accent": "#0068a1",
+  "background": {
+    "sky": ["#0256cc", "#00b6fa", "#79eeff", "#ecffff", "#00aadb"],
+    "veil": 0.32,
+    "layers": [
+      {"type":"shader", "shader":"clouds", "detail":0.35, "params":{"light":"#ffffff", "shade":"#79caff", "cover":0.42, "speed":0.14, "sun":[0.185,0.215], "bottom":0.68}},
+      {"type":"shader", "shader":"rays", "blend":"screen", "detail":0.25, "params":{"source":[0.185,0.215], "color":"#fffecf", "strength":0.48, "speed":0.16}},
+      {"type":"shader", "shader":"frutiger-aero-aqua-vista.wgsl"},
+      {"type":"shader", "shader":"water", "params":{"horizon":0.676, "color":"#006fcd", "depth":0.82, "ripple":0.32, "speed":0.29, "shine":0.68}},
+      {"type":"particles", "shape":"ring", "colors":["#ffffff","#afffff"], "count":38, "size":[5,35], "speed":[4,16], "direction":[0.12,-1], "alpha":[0.22,0.59], "sway":12, "depth":0.45},
+      {"type":"shader", "shader":"frutiger-aero-aqua-vista-glass.wgsl"},
+      {"type":"particles", "shape":"star", "colors":["#ffffff","#fcffdc"], "count":42, "size":[4,23], "speed":[1,5], "direction":[0,-1], "twinkle":0.94, "depth":0.9}
+    ],
+    "post":{"vignette":0.13}
+  }
+}
